@@ -1,1 +1,241 @@
-index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Samuel Robinson - Monte Caseros, Corrientes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f7f9fa;
+    }
+
+    .container {
+      max-width: 700px;
+      background: white;
+      padding: 25px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px #d1d1d1;
+    }
+
+    .seccion {
+      margin-bottom: 32px;
+    }
+
+    h1, h2 {
+      color: #095b86;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #008cba;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005f7e;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #e0e0e0;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background: #eef6fb;
+    }
+
+    iframe {
+      width: 100%;
+      border: 0;
+      height: 320px;
+      border-radius: 8px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: #555;
+      margin-top: 40px;
+    }
+
+    .hospital-img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #c1c1c1;
+    }
+
+    .img-caption {
+      font-size: 13px;
+      color: #666;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Información institucional -->
+  <div class="seccion">
+    <h1>Hospital Samuel Robinson</h1>
+    <h3>Monte Caseros, Corrientes</h3>
+
+    <p>
+      El Hospital Samuel Robinson es uno de los principales centros de salud de la región de Monte Caseros,
+      Corrientes.
+      <br><br>
+
+      <b>Misión:</b>
+      Brindar atención médica integral y de calidad a la comunidad,
+      con calidez humana y profesionalismo.
+      <br><br>
+
+      <b>Historia:</b>
+      Fundado en 1948, cuenta con décadas de experiencia
+      entregando servicios en distintas especialidades.
+      <br><br>
+
+      <b>Servicios principales:</b>
+      Clínica Médica, Pediatría, Cardiología,
+      Ginecología, Emergencias,
+      Laboratorio, Nutrición, Psicología y más.
+    </p>
+
+  </div>
+
+  <!-- Ubicación -->
+  <div class="seccion">
+
+    <h2>Ubicación</h2>
+
+    <p>
+      <b>Dirección:</b>
+      Av. Hipólito Yrigoyen 906,
+      Monte Caseros, Corrientes, Argentina
+      <br><br>
+
+      <b>Teléfono:</b>
+      <a href="tel:08001234567">0800-123-4567</a>
+    </p>
+
+    <img
+      class="hospital-img"
+      src="https://lh5.googleusercontent.com/p/AF1QipPzo6bTOYqg4UZCCl4FbEZhat4dF45rJtn0_KQe=w1080-h720-k-no"
+      alt="Hospital Samuel Robinson">
+
+    <div class="img-caption">
+      Fachada del Hospital Samuel Robinson
+      (imagen de Google Maps, puede no ser actual).
+    </div>
+
+    <!-- Mapa -->
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.1311995483384!2d-57.63391662247506!3d-30.255501211948526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94467b9dcc2237e1%3A0xaeb737a2e91be7d7!2sAv.%20Hip%C3%B3lito%20Yrigoyen%20906%2C%20Monte%20Caseros%2C%20Corrientes!5e0!3m2!1ses!2sar!4v1682815937860!5m2!1ses!2sar"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+  </div>
+
+  <!-- Horarios -->
+  <div class="seccion">
+
+    <h2>Horarios de Atención</h2>
+
+    <table>
+      <tr>
+        <th>Servicio</th>
+        <th>Horario</th>
+      </tr>
+
+      <tr>
+        <td>Consultorios externos</td>
+        <td>Lunes a Viernes 08:00 - 18:00</td>
+      </tr>
+
+      <tr>
+        <td>Emergencias</td>
+        <td>24 horas</td>
+      </tr>
+
+      <tr>
+        <td>Laboratorio</td>
+        <td>Lunes a Viernes 07:00 - 12:00</td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  <!-- Formulario -->
+  <div class="seccion">
+
+    <h2>Solicitar Turno</h2>
+
+    <form>
+
+      <label>Nombre completo</label>
+      <input type="text" required>
+
+      <label>DNI</label>
+      <input type="number" required>
+
+      <label>Especialidad</label>
+      <select required>
+        <option>Clínica Médica</option>
+        <option>Pediatría</option>
+        <option>Cardiología</option>
+        <option>Ginecología</option>
+        <option>Psicología</option>
+      </select>
+
+      <label>Mensaje</label>
+      <textarea rows="4"></textarea>
+
+      <button type="submit">
+        Enviar Solicitud
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- Pie -->
+  <div class="footer">
+    © 2026 Hospital Samuel Robinson -
+    Monte Caseros, Corrientes
+  </div>
+
+</div>
+
+</body>
+</html>
+
